@@ -9,7 +9,7 @@ This website is not for commercial purposes and I do not represent the restauran
 
 ## Installing the App
 #### from the command line:
-1. git clone https://github.com
+1. git clone https://github.com/MichaelLee44/ReactivePerspectives_MK/
 2. cd ReactivePerspectives_MK
 3. npm i
 #### by downloading it from GitHub
