@@ -1,4 +1,7 @@
-# Reactive Perspectives: Charlie Brown's Pancake & Steakhouse ### By Michael Kellems
+# Reactive Perspectives: Charlie Brown's Pancake & Steakhouse
+### By Michael Kellems
+
+
 
 ## About This App
 This is a web site I made using vite and react that represents my favorite restaurant.
