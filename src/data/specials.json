@@ -1,0 +1,47 @@
+{
+    "specials": 
+    [
+        {   
+            "dayOfWeek": "Monday",
+            "title": "Breaded Pork Tenderloin",
+            "price": 9.99,
+            "img": "/images/tenderloin.jpg"
+        },
+        {   
+            "dayOfWeek": "Tuesday",
+            "title": "Raceway Wrap",
+            "price": 8.99,
+            "img": "/images/wrap.jpg"
+        },
+        {   
+            "dayOfWeek": "Wednesday",
+            "title": "Pancake Meal",
+            "price": 9.99,
+            "img": "/images/pancakemeal.jpg"
+        },
+        {   
+            "dayOfWeek": "Thursday",
+            "title": "Strawberry Banana Pancakes",
+            "price": 10.99,
+            "img": "/images/strawnanapancakes.jpg"
+        },
+        {   
+            "dayOfWeek": "Friday",
+            "title": "French Toast",
+            "price": 7.99,
+            "img": "/images/frenchtoast.jpg"
+        },
+        {   
+            "dayOfWeek": "Saturday",
+            "title": "Raceway Platter",
+            "price": 10.99,
+            "img": "/images/racewayplatter.jpg"
+        },
+        {   
+            "dayOfWeek": "Sunday",
+            "title": "Rise & Shine Oatmeal Bowl",
+            "price": 8.99,
+            "img": "/images/oatmeal.jpg"
+        }
+    ]
+}
